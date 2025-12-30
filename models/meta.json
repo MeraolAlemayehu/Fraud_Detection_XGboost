@@ -1,0 +1,32 @@
+{
+  "threshold": 0.15000000000000002,
+  "features": [
+    "amount",
+    "log_amount",
+    "category",
+    "channel",
+    "hour_sin",
+    "hour_cos",
+    "is_night",
+    "weekday",
+    "customer_age",
+    "account_age_days",
+    "secs_since_last",
+    "count_10m",
+    "count_1h",
+    "count_24h",
+    "sum_1h",
+    "sum_24h",
+    "small_count_1h",
+    "amount_vs_mean",
+    "amount_zscore",
+    "amount_vs_max",
+    "km_from_last",
+    "speed_kmh",
+    "km_from_usual",
+    "new_device",
+    "device_count",
+    "new_category",
+    "history_len"
+  ]
+}

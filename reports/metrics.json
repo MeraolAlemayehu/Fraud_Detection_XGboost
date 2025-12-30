@@ -1,0 +1,36 @@
+{
+  "test_rows": 30265,
+  "test_frauds": 252,
+  "pr_auc": 0.9943672449594622,
+  "roc_auc": 0.9992158160035413,
+  "brier": 0.00039115711115300655,
+  "threshold": 0.15000000000000002,
+  "precision": 0.8650519031141869,
+  "recall": 0.9920634920634921,
+  "f1": 0.9242144177449169,
+  "confusion": {
+    "tp": 250,
+    "fp": 39,
+    "fn": 2,
+    "tn": 29974
+  },
+  "cost_with_model": 1738.8400000000001,
+  "cost_without_model": 37427.93,
+  "recall_by_fraud_type": {
+    "account_takeover": 1.0,
+    "card_testing": 1.0,
+    "impossible_travel": 1.0,
+    "stealth": 0.882
+  },
+  "best_params": {
+    "eta": 0.04921963891867289,
+    "max_depth": 8,
+    "min_child_weight": 1.7471990329447922,
+    "subsample": 0.8526472572085292,
+    "colsample_bytree": 0.953583970195225,
+    "gamma": 0.2122073266046389,
+    "lambda": 5.057224523584959,
+    "alpha": 0.002238447694740516,
+    "scale_pos_weight": 72.75431751052098
+  }
+}

@@ -42,7 +42,7 @@ python demo.py                       # try two example transactions
 python -m pytest -q                  # run tests
 uvicorn api.main:app --reload        # start the API
 ```
-API docs: http://127.0.0.1:8000/docs
+main API docs: http://127.0.0.1:8000/docs
 
 ## Project Structure
 ```
